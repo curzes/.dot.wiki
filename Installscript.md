@@ -3,18 +3,18 @@
 ## Format
 
 ```
-curl -LO http://bit.do/oDFJ9
-bash oDFJ9
+curl -LO https://scripts.curzes.com/format.sh
+bash format.sh
 ```
 
 ## Larbs
 ```
-curl -LO http://bit.do/fNiEN
-bash fNiEN
+curl -LO https://scripts.curzes.com/install.sh
+bash install.sh
 ```
 
 ## Dot
 ```
-curl -LO http://bit.do/DOTSC
-bash DOTSC
+curl -LO https://scripts.curzes.com/git.sh
+bash git.sh
 ```

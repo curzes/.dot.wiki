@@ -1,6 +1,5 @@
-
-nmtui
-
-sudo pacman -S networkmanager-openvpn
-
-sudo openvpn --config file.ovpn
+```
+$ nmtui
+$ sudo pacman -S networkmanager-openvpn
+$ sudo openvpn --config file.ovpn
+```

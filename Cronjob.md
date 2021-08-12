@@ -1,7 +1,8 @@
 # Cronjob
 
-crontab -e
-
-sudo systemctl enable / start cronie.service
+```
+$ crontab -e
+$ sudo systemctl enable / start cronie.service
+```
 
 minute | hour | day of the month | month | day of the week | <command to execute>

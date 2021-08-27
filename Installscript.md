@@ -3,18 +3,15 @@
 ## Format
 
 ```
-curl -LO https://scripts.curzes.com/format.sh
-bash format.sh
+bash <(curl -s https://scripts.curzes.com/format.sh)
 ```
 
 ## Larbs
 ```
-curl -LO https://scripts.curzes.com/install.sh
-bash install.sh
+bash <(curl -s https://scripts.curzes.com/install.sh)
 ```
 
 ## Dot
 ```
-curl -LO https://scripts.curzes.com/git.sh
-bash git.sh
+bash <(curl -s https://scripts.curzes.com/git.sh)
 ```

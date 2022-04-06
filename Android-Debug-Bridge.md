@@ -1,12 +1,12 @@
 Se till att användaren är med i användargruppen adbusers
 
 ```
-sudo usermod -aG adbusers markus
+sudo usermod -aG adbusers <namn>
 ```
 Bekräfta att din användare är med i användargruppen
 
 ```
-groups markus
+groups <namn>
 ```
 
 Gå in i telefonens inställningar aktiverar debug-mode och aktivera USB-felsökning. Koppla in telefonen i datorn med USB-kabeln, och välj USB-inställningen "PTP". Nu borde mobilen hittas med kommandot:

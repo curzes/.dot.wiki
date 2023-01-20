@@ -26,13 +26,17 @@ adb kill-server
 adb start-server
 ```
 
-Lista alla paket som är installerade:
+Lista alla paket som är installerade. Lista alla paket som är inaktiverade:
 ```
 pm list packages
+
+pm list packages -d
 ```
 
 Avinstallera ett program:
 ```
+pm disable-user --user 0 <package name> (ex: com.android.chrome)
+
 pm uninstall --user 0 <package name> (ex: com.android.chrome)
 ```
 
